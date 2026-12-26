@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,UnitPrice,CostPrice
+PROD001,Laptop 1,Electronics,17135,12101.72
+PROD002,Laptop 2,Electronics,26413,20281.31
+PROD003,Smartphone 1,Electronics,17566,11863.71
+PROD004,Smartphone 2,Electronics,43826,27532.19
+PROD005,Headphones 1,Electronics,41634,28849.72
+PROD006,Headphones 2,Electronics,24635,19596.56
+PROD007,Smartwatch 1,Electronics,11742,6493.79
+PROD008,Smartwatch 2,Electronics,37627,22226.41
+PROD009,Tablet 1,Electronics,41228,28332.49
+PROD010,Tablet 2,Electronics,19881,12876.34
+PROD011,T-Shirt 1,Fashion,26800,17104.82
+PROD012,T-Shirt 2,Fashion,1724,1351.18
+PROD013,Jeans 1,Fashion,11108,8547.56
+PROD014,Jeans 2,Fashion,23920,13564.75
+PROD015,Shoes 1,Fashion,32102,20512.01
+PROD016,Shoes 2,Fashion,49501,32581.15
+PROD017,Jacket 1,Fashion,16702,12015.17
+PROD018,Jacket 2,Fashion,26349,15844.98
+PROD019,Handbag 1,Fashion,8146,6403.67
+PROD020,Handbag 2,Fashion,46520,34713.94
+PROD021,Mixer 1,Home & Kitchen,16250,9409.53
+PROD022,Mixer 2,Home & Kitchen,23042,15082.91
+PROD023,Cooker 1,Home & Kitchen,39009,27317.05
+PROD024,Cooker 2,Home & Kitchen,23231,14390.75
+PROD025,Furniture 1,Home & Kitchen,15466,10176.7
+PROD026,Furniture 2,Home & Kitchen,29540,16331.78
+PROD027,Lamp 1,Home & Kitchen,38856,30862.39
+PROD028,Lamp 2,Home & Kitchen,10861,8609.18
+PROD029,Vacuum Cleaner 1,Home & Kitchen,30320,24096.5
+PROD030,Vacuum Cleaner 2,Home & Kitchen,2288,1366.97
+PROD031,Face Cream 1,Beauty,14556,9266.8
+PROD032,Face Cream 2,Beauty,28530,17576.45
+PROD033,Perfume 1,Beauty,46133,31333.42
+PROD034,Perfume 2,Beauty,14414,8895.36
+PROD035,Shampoo 1,Beauty,6055,4162.22
+PROD036,Shampoo 2,Beauty,22993,18213.54
+PROD037,Makeup Kit 1,Beauty,32482,18490.21
+PROD038,Makeup Kit 2,Beauty,29640,23160.12
+PROD039,Sunscreen 1,Beauty,22847,14263.9
+PROD040,Sunscreen 2,Beauty,46305,33522.48
+PROD041,Football 1,Sports,29567,16942.6
+PROD042,Football 2,Sports,16493,10173.72
+PROD043,Cricket Bat 1,Sports,19533,14179.94
+PROD044,Cricket Bat 2,Sports,34810,24050.75
+PROD045,Yoga Mat 1,Sports,12660,9199.48
+PROD046,Yoga Mat 2,Sports,29531,20550.31
+PROD047,Dumbbells 1,Sports,37263,22819.16
+PROD048,Dumbbells 2,Sports,18989,14555.52
+PROD049,Running Shoes 1,Sports,9580,5549.37
+PROD050,Running Shoes 2,Sports,14596,8592.77
